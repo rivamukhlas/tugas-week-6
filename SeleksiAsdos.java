@@ -3,3 +3,21 @@ import java.util.Scanner;
 public class SeleksiAsdos {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
+
+        System.out.println("=== Program Sistem Seleksi Asisten Dosen ===");
+        System.out.println("Silakan masukkan nilai akhir (0-100) untuk mata kuliah berikut:");
+
+        System.out.print("1. Struktur Data: ");
+        double nilaiSD = input.nextDouble();
+
+        System.out.print("2. Pemrograman Berorientasi Objek: ");
+        double nilaiPBO = input.nextDouble();
+
+        System.out.print("3. Basis Data: ");
+        double nilaiBD = input.nextDouble();
+
+        System.out.print("4. Algoritma dan Pemrograman: ");
+        double nilaiAlpro = input.nextDouble();
+
+        System.out.print("5. Rekayasa Perangkat Lunak: ");
+        double nilaiRPL = input.nextDouble();
