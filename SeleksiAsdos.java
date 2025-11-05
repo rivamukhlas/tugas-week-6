@@ -82,3 +82,21 @@ public class SeleksiAsdos {
                     System.out.println("Pilihan tidak valid. Program dihentikan.");
                     input.close();
                     return; // Keluar dari program jika pilihan salah
+
+                    System.out.println("\n--- Hasil Seleksi Mata Kuliah ---");
+            System.out.println("Mata Kuliah Pilihan: " + namaMK);
+            System.out.println("Nilai Anda: " + nilaiPilihan);
+
+            if (nilaiPilihan >= 75) {
+                System.out.println("SELAMAT! Anda dinyatakan eligible untuk menjadi Asisten Dosen " + namaMK + ".");
+            } else {
+                System.out.println("Maaf, nilai Anda belum memenuhi syarat minimal (>= 75) untuk mata kuliah ini.");
+            }
+
+        } else {
+            System.out.println("Maaf, Anda belum memenuhi syarat predikat untuk mendaftar sebagai Asisten Dosen.");
+            System.out.println("Program berakhir.");
+        }
+        input.close();
+    }
+}
