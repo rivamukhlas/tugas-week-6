@@ -24,3 +24,16 @@ public class SeleksiAsdos {
 
         double rataRata100 = (nilaiSD + nilaiPBO + nilaiBD + nilaiAlpro + nilaiRPL) / 5.0;
         double rataRata4_0 = (rataRata100 / 100.0) * 4.0;
+
+        String predikat = "";
+        if (rataRata4_0 >= 3.75) {
+            predikat = "A (Sangat Baik)";
+        } else if (rataRata4_0 >= 3.50) { 
+            predikat = "AB (Baik Sekali)";
+        } else if (rataRata4_0 >= 3.00) { 
+            predikat = "B (Baik)";
+        } else if (rataRata4_0 >= 2.50) { 
+            predikat = "BC (Cukup)";
+        } else { 
+            predikat = "C (Kurang)";
+        }
