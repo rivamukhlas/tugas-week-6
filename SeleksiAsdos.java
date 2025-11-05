@@ -21,3 +21,6 @@ public class SeleksiAsdos {
 
         System.out.print("5. Rekayasa Perangkat Lunak: ");
         double nilaiRPL = input.nextDouble();
+
+        double rataRata100 = (nilaiSD + nilaiPBO + nilaiBD + nilaiAlpro + nilaiRPL) / 5.0;
+        double rataRata4_0 = (rataRata100 / 100.0) * 4.0;
