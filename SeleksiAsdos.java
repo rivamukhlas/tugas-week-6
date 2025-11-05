@@ -41,3 +41,8 @@ public class SeleksiAsdos {
         System.out.println("\n--- Hasil Penilaian Akademik ---");
         System.out.printf("Rata-rata Nilai (skala 4.0): %.2f\n", rataRata4_0);
         System.out.println("Predikat Prestasi: " + predikat);
+
+        if (predikat.equals("A (Sangat Baik)") || predikat.equals("AB (Baik Sekali)")) {
+            System.out.println("Selamat! Anda memenuhi syarat predikat untuk melanjutkan proses seleksi.");
+
+            
