@@ -45,4 +45,14 @@ public class SeleksiAsdos {
         if (predikat.equals("A (Sangat Baik)") || predikat.equals("AB (Baik Sekali)")) {
             System.out.println("Selamat! Anda memenuhi syarat predikat untuk melanjutkan proses seleksi.");
 
-            
+            System.out.println("\n--- Daftar Mata Kuliah Yang Dapat Diajukan Untuk Posisi Asisten Dosen ---");
+            System.out.println("1. Struktur Data");
+            System.out.println("2. Pemrograman Berorientasi Objek");
+            System.out.println("3. Basis Data");
+            System.out.println("4. Algoritma dan Pemrograman");
+            System.out.println("5. Rekayasa Perangkat Lunak");
+            System.out.print("Silakan pilih mata kuliah yang Anda ajukan (1-5): ");
+            int pilihan = input.nextInt();
+
+            double nilaiPilihan = 0;
+            String namaMK = "";
