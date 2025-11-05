@@ -56,3 +56,29 @@ public class SeleksiAsdos {
 
             double nilaiPilihan = 0;
             String namaMK = "";
+
+            switch (pilihan) {
+                case 1:
+                    nilaiPilihan = nilaiSD;
+                    namaMK = "Struktur Data";
+                    break;
+                case 2:
+                    nilaiPilihan = nilaiPBO;
+                    namaMK = "Pemrograman Berorientasi Objek";
+                    break;
+                case 3:
+                    nilaiPilihan = nilaiBD;
+                    namaMK = "Basis Data";
+                    break;
+                case 4:
+                    nilaiPilihan = nilaiAlpro;
+                    namaMK = "Algoritma dan Pemrograman";
+                    break;
+                case 5:
+                    nilaiPilihan = nilaiRPL;
+                    namaMK = "Rekayasa Perangkat Lunak";
+                    break;
+                default:
+                    System.out.println("Pilihan tidak valid. Program dihentikan.");
+                    input.close();
+                    return; // Keluar dari program jika pilihan salah
